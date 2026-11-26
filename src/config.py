@@ -11,6 +11,7 @@ SUBSET = "medium"
 MODELS_DIR = ROOT / "models"
 RESULTS_DIR = ROOT / "results"
 
+SUBSET = "small"
 
 # Audio settings
 SAMPLE_RATE = 22050

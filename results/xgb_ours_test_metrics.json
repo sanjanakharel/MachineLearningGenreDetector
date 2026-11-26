@@ -1,0 +1,63 @@
+{
+  "Electronic": {
+    "precision": 0.5446428571428571,
+    "recall": 0.61,
+    "f1-score": 0.5754716981132075,
+    "support": 100.0
+  },
+  "Experimental": {
+    "precision": 0.3058823529411765,
+    "recall": 0.26,
+    "f1-score": 0.2810810810810811,
+    "support": 100.0
+  },
+  "Folk": {
+    "precision": 0.24770642201834864,
+    "recall": 0.27,
+    "f1-score": 0.2583732057416268,
+    "support": 100.0
+  },
+  "Hip-Hop": {
+    "precision": 0.6796116504854369,
+    "recall": 0.7,
+    "f1-score": 0.6896551724137931,
+    "support": 100.0
+  },
+  "Instrumental": {
+    "precision": 0.34444444444444444,
+    "recall": 0.31,
+    "f1-score": 0.3263157894736842,
+    "support": 100.0
+  },
+  "International": {
+    "precision": 0.532608695652174,
+    "recall": 0.49,
+    "f1-score": 0.5104166666666666,
+    "support": 100.0
+  },
+  "Pop": {
+    "precision": 0.2892561983471074,
+    "recall": 0.35,
+    "f1-score": 0.3167420814479638,
+    "support": 100.0
+  },
+  "Rock": {
+    "precision": 0.625,
+    "recall": 0.55,
+    "f1-score": 0.5851063829787234,
+    "support": 100.0
+  },
+  "accuracy": 0.4425,
+  "macro avg": {
+    "precision": 0.44614407762894315,
+    "recall": 0.4425,
+    "f1-score": 0.4428952597395933,
+    "support": 800.0
+  },
+  "weighted avg": {
+    "precision": 0.4461440776289431,
+    "recall": 0.4425,
+    "f1-score": 0.44289525973959337,
+    "support": 800.0
+  }
+}

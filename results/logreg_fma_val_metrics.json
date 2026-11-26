@@ -1,0 +1,111 @@
+{
+  "Blues": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 8.0
+  },
+  "Classical": {
+    "precision": 0.7758620689655172,
+    "recall": 0.7258064516129032,
+    "f1-score": 0.75,
+    "support": 62.0
+  },
+  "Country": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 18.0
+  },
+  "Easy Listening": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 2.0
+  },
+  "Electronic": {
+    "precision": 0.6634877384196185,
+    "recall": 0.7705696202531646,
+    "f1-score": 0.7130307467057101,
+    "support": 632.0
+  },
+  "Experimental": {
+    "precision": 0.45263157894736844,
+    "recall": 0.38222222222222224,
+    "f1-score": 0.41445783132530123,
+    "support": 225.0
+  },
+  "Folk": {
+    "precision": 0.650887573964497,
+    "recall": 0.7236842105263158,
+    "f1-score": 0.6853582554517134,
+    "support": 152.0
+  },
+  "Hip-Hop": {
+    "precision": 0.5317073170731708,
+    "recall": 0.4954545454545455,
+    "f1-score": 0.5129411764705882,
+    "support": 220.0
+  },
+  "Instrumental": {
+    "precision": 0.25555555555555554,
+    "recall": 0.17557251908396945,
+    "f1-score": 0.2081447963800905,
+    "support": 131.0
+  },
+  "International": {
+    "precision": 0.5377358490566038,
+    "recall": 0.5588235294117647,
+    "f1-score": 0.5480769230769231,
+    "support": 102.0
+  },
+  "Jazz": {
+    "precision": 0.41379310344827586,
+    "recall": 0.3076923076923077,
+    "f1-score": 0.35294117647058826,
+    "support": 39.0
+  },
+  "Old-Time / Historic": {
+    "precision": 0.9743589743589743,
+    "recall": 0.7450980392156863,
+    "f1-score": 0.8444444444444444,
+    "support": 51.0
+  },
+  "Pop": {
+    "precision": 0.16666666666666666,
+    "recall": 0.06557377049180328,
+    "f1-score": 0.09411764705882353,
+    "support": 122.0
+  },
+  "Rock": {
+    "precision": 0.7732997481108312,
+    "recall": 0.8635724331926864,
+    "f1-score": 0.8159468438538205,
+    "support": 711.0
+  },
+  "Soul-RnB": {
+    "precision": 0.07692307692307693,
+    "recall": 0.05555555555555555,
+    "f1-score": 0.06451612903225806,
+    "support": 18.0
+  },
+  "Spoken": {
+    "precision": 0.125,
+    "recall": 0.08333333333333333,
+    "f1-score": 0.1,
+    "support": 12.0
+  },
+  "accuracy": 0.6351297405189621,
+  "macro avg": {
+    "precision": 0.3998693282181348,
+    "recall": 0.3720599086278912,
+    "f1-score": 0.3814984981418913,
+    "support": 2505.0
+  },
+  "weighted avg": {
+    "precision": 0.6037411049708629,
+    "recall": 0.6351297405189621,
+    "f1-score": 0.615326943669011,
+    "support": 2505.0
+  }
+}
