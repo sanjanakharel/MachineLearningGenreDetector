@@ -1,0 +1,32 @@
+{
+  "requested": 8000,
+  "created": 7994,
+  "already_available": 0,
+  "failed": 6,
+  "failures": [
+    {
+      "track_id": 98565,
+      "error": "Unspecified internal error."
+    },
+    {
+      "track_id": 98567,
+      "error": "Unspecified internal error."
+    },
+    {
+      "track_id": 98569,
+      "error": "Unspecified internal error."
+    },
+    {
+      "track_id": 99134,
+      "error": "Error opening 'C:\\\\Users\\\\Nev\\\\dev\\\\COSC 4368 AI\\\\genre_prediction_final_proj\\\\MachineLearningGenreDetector\\\\data\\\\raw\\\\fma_medium\\\\099\\\\099134.mp3': File does not exist or is not a regular file (possibly a pipe?)."
+    },
+    {
+      "track_id": 108925,
+      "error": "Error opening 'C:\\\\Users\\\\Nev\\\\dev\\\\COSC 4368 AI\\\\genre_prediction_final_proj\\\\MachineLearningGenreDetector\\\\data\\\\raw\\\\fma_medium\\\\108\\\\108925.mp3': File does not exist or is not a regular file (possibly a pipe?)."
+    },
+    {
+      "track_id": 133297,
+      "error": "Error opening 'C:\\\\Users\\\\Nev\\\\dev\\\\COSC 4368 AI\\\\genre_prediction_final_proj\\\\MachineLearningGenreDetector\\\\data\\\\raw\\\\fma_medium\\\\133\\\\133297.mp3': File does not exist or is not a regular file (possibly a pipe?)."
+    }
+  ]
+}
