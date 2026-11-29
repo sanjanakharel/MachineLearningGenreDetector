@@ -15,6 +15,8 @@ from sklearn.svm import SVC
 from xgboost import XGBClassifier
 
 from . import config
+
+RESULTS_DIR = config.RESULTS_DIR / "classification"
 from .data import get_labels, get_split_ids, load_precomputed_features, load_tracks
 from .evaluate import evaluate
 
@@ -76,8 +78,8 @@ def main():
         model = build_model(name)
         model.fit(X_train, y_train)
         tag = f"{name}_{args.features}"
-        evaluate(y_val, model.predict(X_val), class_names, f"{tag}_val")
-        evaluate(y_test, model.predict(X_test), class_names, f"{tag}_test")
+        evaluate(y_val, model.predict(X_val), class_names, f"{tag}_val", output_dir=RESULTS_DIR)
+        evaluate(y_test, model.predict(X_test), class_names, f"{tag}_test", output_dir=RESULTS_DIR)
         joblib.dump(model, config.MODELS_DIR / f"{tag}.joblib")
 
 

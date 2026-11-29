@@ -10,9 +10,10 @@ from sklearn.metrics import accuracy_score, classification_report, confusion_mat
 from . import config
 
 
-def evaluate(y_true, y_pred, class_names, name):
+def evaluate(y_true, y_pred, class_names, name, output_dir=None):
     """Print and save accuracy / precision / recall / F1, and save a confusion matrix plot."""
-    config.RESULTS_DIR.mkdir(exist_ok=True)
+    output_dir = config.RESULTS_DIR if output_dir is None else output_dir
+    output_dir.mkdir(parents=True, exist_ok=True)
     labels = list(range(len(class_names)))
 
     acc = accuracy_score(y_true, y_pred)
@@ -22,7 +23,7 @@ def evaluate(y_true, y_pred, class_names, name):
     report_dict = classification_report(
         y_true, y_pred, labels=labels, target_names=class_names, zero_division=0, output_dict=True
     )
-    with open(config.RESULTS_DIR / f"{name}_metrics.json", "w") as f:
+    with open(output_dir / f"{name}_metrics.json", "w") as f:
         json.dump(report_dict, f, indent=2)
 
     cm = confusion_matrix(y_true, y_pred, labels=labels, normalize="true")
@@ -32,13 +33,14 @@ def evaluate(y_true, y_pred, class_names, name):
     plt.ylabel("True")
     plt.title(f"{name} — accuracy {acc:.3f}")
     plt.tight_layout()
-    plt.savefig(config.RESULTS_DIR / f"{name}_confusion_matrix.png", dpi=150)
+    plt.savefig(output_dir / f"{name}_confusion_matrix.png", dpi=150)
     plt.close()
     return acc
 
 
-def plot_loss_curves(train_losses, val_losses, name):
-    config.RESULTS_DIR.mkdir(exist_ok=True)
+def plot_loss_curves(train_losses, val_losses, name, output_dir=None):
+    output_dir = config.RESULTS_DIR if output_dir is None else output_dir
+    output_dir.mkdir(parents=True, exist_ok=True)
     plt.figure()
     plt.plot(train_losses, label="train")
     plt.plot(val_losses, label="validation")
@@ -47,5 +49,5 @@ def plot_loss_curves(train_losses, val_losses, name):
     plt.title(f"{name} loss")
     plt.legend()
     plt.tight_layout()
-    plt.savefig(config.RESULTS_DIR / f"{name}_loss.png", dpi=150)
+    plt.savefig(output_dir / f"{name}_loss.png", dpi=150)
     plt.close()

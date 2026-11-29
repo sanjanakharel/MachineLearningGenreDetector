@@ -12,6 +12,8 @@ from torch.utils.data import DataLoader, Dataset
 from torchvision.models import ResNet18_Weights, resnet18
 
 from . import config
+
+RESULTS_DIR = config.RESULTS_DIR / "resnet"
 from .data import get_labels, get_split_ids, load_tracks
 from .evaluate import evaluate, plot_loss_curves
 from .make_spectrograms import SPEC_DIR
@@ -248,10 +250,10 @@ def main():
     )
 
     config.MODELS_DIR.mkdir(parents=True, exist_ok=True)
-    config.RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
     checkpoint_path = config.MODELS_DIR / f"{args.name}.pt"
-    history_path = config.RESULTS_DIR / f"{args.name}_history.csv"
+    history_path = RESULTS_DIR / f"{args.name}_history.csv"
 
     best_val_loss = float("inf")
     bad_epochs = 0
@@ -319,6 +321,7 @@ def main():
         [row["train_loss"] for row in history],
         [row["val_loss"] for row in history],
         args.name,
+        output_dir=RESULTS_DIR,
     )
 
     # Evaluate the checkpoint selected by validation loss.
@@ -342,6 +345,7 @@ def main():
         test_pred,
         class_names,
         f"{args.name}_test",
+        output_dir=RESULTS_DIR,
     )
 
     print(f"\nSaved model: {checkpoint_path}")
